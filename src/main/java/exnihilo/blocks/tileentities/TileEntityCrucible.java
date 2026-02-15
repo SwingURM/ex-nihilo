@@ -204,7 +204,7 @@ public class TileEntityCrucible extends TileEntity implements IFluidHandler, ISi
     }
 
     public float getCapacity() {
-        return 10000.0F - this.solidVolume + this.fluidVolume + this.airVolume;
+        return 10000.0F - (this.solidVolume + this.fluidVolume + this.airVolume);
     }
 
     public float getMeltSpeed() {
